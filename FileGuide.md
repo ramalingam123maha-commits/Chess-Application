@@ -11,7 +11,7 @@ This guide lists each file in the repository and says what it does.
 | `Plan.md` | Development plan. |
 | `Worklog.md` | Log of work done so far. |
 | `AgentRules.md` | Rules that AI agents follow when they work in this repository. |
-| `Fileguide.md` | This file. |
+| `FileGuide.md` | This file. |
 | `.gitignore` | Files that Git ignores. |
 | `Docs/DesignDocument.md` | Design of the game. |
 
@@ -24,7 +24,7 @@ chess-application/
 ├── Plan.md
 ├── Worklog.md
 ├── AgentRules.md
-├── Fileguide.md
+├── FileGuide.md
 ├── Docs/
 │   └── DesignDocument.md
 ├── src/
