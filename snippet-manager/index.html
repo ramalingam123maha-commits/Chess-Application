@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Snippet Manager</title>
+  <!-- Prism.js: core theme, and the autoloader that fetches language grammars on demand -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="brand">&lt;/&gt; Snippet Manager</h1>
+    <div class="search">
+      <label for="search" class="visually-hidden">Search snippets</label>
+      <input id="search" type="search" placeholder="Search title, code, description or tag…" autocomplete="off">
+    </div>
+    <button id="new-btn" class="btn btn-primary" type="button">+ New snippet</button>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="Filter by tag">
+      <div class="sidebar-head">
+        <h2>Tags</h2>
+        <button id="clear-tags" class="link-btn" type="button" hidden>Clear</button>
+      </div>
+      <ul id="tag-list" class="tag-list"></ul>
+    </aside>
+
+    <main>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+      <div id="snippets" class="grid"></div>
+    </main>
+  </div>
+
+  <!-- Add / edit dialog -->
+  <dialog id="editor" aria-labelledby="editor-title">
+    <form id="editor-form" method="dialog" novalidate>
+      <h2 id="editor-title">New snippet</h2>
+
+      <label for="f-title">Title</label>
+      <input id="f-title" name="title" type="text" required maxlength="120">
+
+      <label for="f-language">Language</label>
+      <select id="f-language" name="language"></select>
+
+      <label for="f-tags">Tags <span class="hint">(comma separated)</span></label>
+      <input id="f-tags" name="tags" type="text" placeholder="array, utility, async">
+
+      <label for="f-description">Description <span class="hint">(optional)</span></label>
+      <input id="f-description" name="description" type="text" maxlength="300">
+
+      <label for="f-code">Code</label>
+      <textarea id="f-code" name="code" rows="12" required spellcheck="false" wrap="off"></textarea>
+
+      <p id="form-error" class="form-error" role="alert" hidden></p>
+
+      <div class="dialog-actions">
+        <button type="button" id="cancel-btn" class="btn">Cancel</button>
+        <button type="submit" class="btn btn-primary">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-core.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

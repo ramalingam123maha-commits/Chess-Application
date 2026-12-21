@@ -1,5 +1,28 @@
 # Worklog
 
+## Entry: Code Snippet Manager (latest)
+
+### Tasks Undertaken
+* Built a code snippet manager after approval: Prism.js highlighting, tag filtering, copy button, add/edit/delete and search.
+
+### Changes Made
+1. Created `snippet-manager/index.html`, `styles.css`, `app.js` and `README.md`.
+2. Added a `snippet-manager/` section to `FileGuide.md` and step 12 to `Plan.md`.
+
+### Commands Executed
+* `python3 -m http.server` to serve the folder, and `node --check app.js`.
+* Installed `playwright` and Chromium in a temporary folder, ran an end-to-end script, then deleted the folder.
+
+### Issues Encountered and Resolutions
+1. The copy button showed "Failed" in headless Chromium, because the Clipboard API was refused.
+   * Fix: `copyText` now falls back to the `execCommand('copy')` route when `writeText` is rejected.
+2. The first screenshot check did not show the tag filter working, and the check budget ran out.
+   * A jsdom test and the Playwright script both showed the filter working, so this was a problem with the check, not the app.
+
+### Outcomes
+* Playwright script passed: highlighting (110 Prism tokens), tag filter (including two tags together and Clear), search (including no results), copy ("Copied!"), add with validation, edit, persistence after reload, and delete.
+* No browser console errors. The chess code and tests were not touched and not re-run.
+
 ## Entry: Setup Initial Tracking Documentation
 * **Timestamp**: Initial Setup Session
 
