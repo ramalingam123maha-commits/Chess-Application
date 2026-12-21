@@ -124,6 +124,15 @@ The Windows Forms front end. It depends on `Chess.Core`.
 | `Rendering/PieceImageProvider.cs` | Loads piece images. |
 | `Resources/Pieces/` | Piece image files. Currently empty. |
 
+## snippet-manager
+
+A separate static web app for storing code snippets. It is unrelated to the chess game.
+
+* `index.html`: the page, the add/edit dialog and the Prism.js CDN links.
+* `styles.css`: layout and look.
+* `app.js`: snippet storage in `localStorage`, rendering, search, tag filter, copy button and the editor.
+* `README.md`: features and how to open it.
+
 ## tests/Chess.Tests
 
 Unit tests for `Chess.Core`.

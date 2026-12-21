@@ -30,6 +30,10 @@
 9. Wrote the full project description into `Readme.md` after approval.
 10. Approved the end-to-end build. Installed the .NET 8 SDK in the home folder, wrote the project files and the solution, built Core, then the tests, then the UI, and fixed what failed (see `Worklog.md`).
 11. Wrote `Docs/DesignDocument.md` and updated `Readme.md`.
+12. Built a separate code snippet manager in `snippet-manager/` after approval (see below).
+    * Plain HTML, CSS and JavaScript, with Prism.js from a CDN and `localStorage` for storage.
+    * It has add, edit and delete, search, tag filtering and a copy button.
+    * Verified in headless Chromium. Not part of the chess game, and no chess code was changed.
 
 ## 4. TODO List
 * [x] Create the three tracking files
